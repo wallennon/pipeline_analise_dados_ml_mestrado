@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Se usar este código, cite-o como abaixo."
+title: "Pipeline de dados e aprendizado de máquina para a análise de aridização em Patos-PB"
+version: "4.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/wallennon/pipeline_analise_dados_ml_mestrado"
+authors:
+  - family-names: "Dunga"
+    given-names: "Wallennon Germano"
+    affiliation: "Instituto Federal da Paraíba (IFPB), PPGTI"
+keywords:
+  - aridização
+  - semiárido
+  - aprendizado de máquina
+  - random forest
+  - xgboost
+  - MODIS
+  - INMET

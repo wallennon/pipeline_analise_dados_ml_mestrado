@@ -1,0 +1,15 @@
+# dados e saídas (não versionados)
+data/*
+!data/README.md
+saida*/
+dados/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+
+# sistema
+.DS_Store
